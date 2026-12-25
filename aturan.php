@@ -1,0 +1,13 @@
+<?php $pageTitle='Aturan Sewa — Auto Motor';require_once 'config.php';include 'header.php'; ?>
+<div class="form-wrap wide"><span class="eyebrow">SEBELUM MELAKUKAN BOOKING</span><h1>Aturan sewa motor</h1><p class="muted">Mohon baca ketentuan berikut supaya proses sewa nyaman dan jelas untuk semua pihak.</p>
+<div class="rule-list">
+<div class="rule"><h3>01. Khusus mahasiswa</h3><p>Layanan Auto Motor saat ini ditujukan khusus mahasiswa. Siapkan KTP dan KTM untuk verifikasi/jaminan saat proses sewa.</p></div>
+<div class="rule"><h3>02. Durasi dan harga</h3><p>Harga mulai Rp10.000 per jam. Minimal sewa 4 jam (mulai Rp40.000 untuk tarif Rp10.000/jam). Tersedia pilihan harian, mingguan, dan bulanan. Tarif akhir mengikuti motor yang dipilih.</p></div>
+<div class="rule"><h3>03. Booking dan pembayaran</h3><p>Isi formulir booking dengan jadwal dan tujuan yang benar. Booking belum otomatis disetujui sebelum admin mengonfirmasi ketersediaan. Pembayaran awal berupa DP; pelanggan baru wajib melunasi sebelum/ketika motor diserahkan sesuai arahan admin.</p></div>
+<div class="rule"><h3>04. Pengantaran motor</h3><p>Setelah booking disetujui, tim akan mengatur pengantaran motor kepada pelanggan. Jam layanan pengantaran 07.00–22.00.</p></div>
+<div class="rule"><h3>05. Keterlambatan</h3><p>Toleransi keterlambatan pengembalian adalah 20 menit. Jika melewati waktu tersebut, denda atau tambahan durasi akan mengikuti kesepakatan dengan admin. Hubungi admin lebih awal bila perlu perpanjangan.</p></div>
+<div class="rule"><h3>06. Kerusakan dan tanggung jawab</h3><p>Pelanggan bertanggung jawab menjaga motor selama masa sewa. Jika terjadi kerusakan atau kehilangan, segera hubungi admin; penanganan/biaya dibicarakan berdasarkan kondisi dan kesepakatan.</p></div>
+<div class="rule"><h3>07. Tujuan penggunaan</h3><p>Isi tujuan penggunaan dengan jujur. Auto Motor juga dapat ditanya untuk kebutuhan travel dan pindahan, dengan harga berdasarkan kebutuhan.</p></div>
+<div class="rule"><h3>08. Ketersediaan armada</h3><p>Daftar di website merupakan katalog awal. Status dan unit yang benar-benar tersedia harus dikonfirmasi oleh admin sebelum booking dinyatakan diterima.</p></div>
+</div><p class="note" style="margin-top:20px">Catatan: nominal DP, denda, tarif bulanan, dan biaya travel/pindahan ditentukan saat konfirmasi admin karena belum ada nominal tetap yang ditetapkan dalam hasil wawancara.</p><div style="margin-top:22px"><a class="btn" href="index.php#motor">Pilih Motor</a></div></div>
+<?php include 'footer.php'; ?>
